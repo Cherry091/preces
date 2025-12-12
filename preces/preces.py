@@ -118,3 +118,4 @@ tk.Button(btn_frame, text="Eksportēt CSV", command=export_to_csv).grid(row=0, c
 # Pārlāde tabulu, palaid kodu, līdz lietotājs iziet no programmas.
 refresh_table()
 root.mainloop()
+
